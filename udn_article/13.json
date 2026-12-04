@@ -1,6 +1,18 @@
 {
     "雜誌": [
         {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/04/35580612.jpg&M=1&s=Y&x=79&y=0&sw=678&sh=452&exp=3600&w=300",
+            "title": "辦麵包祭、幫職人烘焙師暴紅，苗林行二代賣麵粉賣到要上市",
+            "link": "https://udn.com//news/story/6837/9919405?from=udn-catebreaknews_ch2",
+            "time": "2026-12-04 08:43"
+        },
+        {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/04/35580617.jpg&M=1&s=Y&x=60&y=0&sw=678&sh=452&exp=3600&w=300",
+            "title": "它讓台積電找上昔日對手代工 半導體新熱點矽中介層誰受惠？",
+            "link": "https://udn.com//news/story/6837/9919414?from=udn-catebreaknews_ch2",
+            "time": "2026-12-04 08:42"
+        },
+        {
             "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/03/35578678.jpg&M=1&s=Y&x=0&y=0&sw=1200&sh=800&exp=3600&w=300",
             "title": "衛福部樂生醫院院長 王偉傑：讓居民放心就近看病 帶領樂生拓展醫療服務",
             "link": "https://udn.com//news/story/7016/9918101?from=udn-catebreaknews_ch2",
@@ -17,18 +29,6 @@
             "title": "姜冠宇：AI會取代醫師 還是成為醫療好幫手？",
             "link": "https://udn.com//news/story/7016/9918112?from=udn-catebreaknews_ch2",
             "time": "2026-12-03 15:25"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/03/35578772.jpg&M=1&s=Y&x=0&y=0&sw=1197&sh=798&exp=3600&w=300",
-            "title": "智齒一定要拔嗎？長歪、橫著長別輕忽 6大問題一次搞懂",
-            "link": "https://udn.com//news/story/7016/9918149?from=udn-catebreaknews_ch2",
-            "time": "2026-12-03 15:25"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/03/35578525.jpg&M=1&s=Y&x=200&y=0&sw=932&sh=621&exp=3600&w=300",
-            "title": "低軌衛星需求爆發 萊德光電明年獲利成長！",
-            "link": "https://udn.com//news/story/6850/9917921?from=udn-catebreaknews_ch2",
-            "time": "2026-12-03 14:21"
         }
     ]
 }
