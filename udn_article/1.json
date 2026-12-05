@@ -1,7 +1,19 @@
 {
     "要聞": [
         {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://p.udn.com.tw/upf/2017_news/noimg_cid6638_7.jpg&w=300",
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/04/35580800.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=300",
+            "title": "盧秀燕掌舵、羅智強操盤 徐巧芯揭蔣萬安抗洋流勝選關鍵",
+            "link": "https://udn.com//news/story/6656/9919519?from=udn-catebreaknews_ch2",
+            "time": "2026-12-05 08:30"
+        },
+        {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35583611.png&M=1&s=Y&x=0&y=0&sw=798&sh=532&exp=3600&w=300",
+            "title": "鄭麗文有看見並接住藍白入黨潮背後的集體焦慮嗎？",
+            "link": "https://udn.com//news/story/125082/9921444?from=udn-catebreaknews_ch2",
+            "time": "2026-12-05 05:51"
+        },
+        {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://p.udn.com.tw/upf/2017_news/noimg_cid6638_0.jpg&w=300",
             "title": "普發2萬元 政院不副署",
             "link": "https://udn.com//news/story/6656/9921295?from=udn-catebreaknews_ch2",
             "time": "2026-12-05 02:27"
@@ -17,18 +29,6 @@
             "title": "卓揆：每條國防預算都全刪 國防將空洞",
             "link": "https://udn.com//news/story/10930/9921336?from=udn-catebreaknews_ch2",
             "time": "2026-12-05 01:59"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35583571.jpg&M=1&s=Y&x=0&y=0&sw=974&sh=650&exp=3600&w=300",
-            "title": "國防預算…今年度被刪項目 明年度復活暴增",
-            "link": "https://udn.com//news/story/10930/9921335?from=udn-catebreaknews_ch2",
-            "time": "2026-12-05 01:54"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35583655.jpg&M=1&s=Y&x=0&y=43&sw=1195&sh=797&exp=3600&w=300",
-            "title": "11度不副署…卓揆拒普發2萬 白營：打財政紀律大旗 破壞憲政",
-            "link": "https://udn.com//news/story/6656/9921344?from=udn-catebreaknews_ch2",
-            "time": "2026-12-05 01:49"
         }
     ]
 }
