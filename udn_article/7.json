@@ -1,10 +1,16 @@
 {
     "股市": [
         {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/10/08/35404112.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=300",
-            "title": "美股邁入23小時交易 台灣的挑戰",
-            "link": "https://udn.com//news/story/7251/9922488?from=udn-catebreaknews_ch2",
-            "time": "2026-12-06 02:27"
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35584179.jpg&M=1&x=&y=&sw=&sh=&exp=3600&w=300",
+            "title": "黃仁勳恐二度離職！預測市場估明年底前機率飆至40％ 川普態度轉保留",
+            "link": "https://udn.com//news/story/12806/9921757?from=udn-catebreaknews_ch2",
+            "time": "2026-12-06 08:47"
+        },
+        {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35584149.jpg&M=1&x=&y=&sw=&sh=&exp=3600&w=300",
+            "title": "0050、0052、0056換股名單出爐！台塑重返0050 0056剔除聯發科、兆豐金等5檔",
+            "link": "https://udn.com//news/story/123006/9921716?from=udn-catebreaknews_ch2",
+            "time": "2026-12-06 08:24"
         },
         {
             "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/10/19/35433107.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=300",
@@ -23,12 +29,6 @@
             "title": "台股反彈格局遇考驗 必須守住月線且量能回升才有望挑戰近期高點",
             "link": "https://udn.com//news/story/7251/9922264?from=udn-catebreaknews_ch2",
             "time": "2026-12-05 16:44"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35584919.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&exp=3600&w=300",
-            "title": "鴻海營收／11月1.26兆元年增49.33% 前11月10.23兆元為全台首次",
-            "link": "https://udn.com//news/story/7252/9922222?from=udn-catebreaknews_ch2",
-            "time": "2026-12-05 15:57"
         }
     ]
 }
