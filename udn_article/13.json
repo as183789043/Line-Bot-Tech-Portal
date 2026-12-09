@@ -1,6 +1,18 @@
 {
     "雜誌": [
         {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/09/35596008.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=300",
+            "title": "車用晶片大廠恩智浦殺入AI資料中心「核心要求不能被駭」拚3年營收翻5倍",
+            "link": "https://udn.com//news/story/6839/9929705?from=udn-catebreaknews_ch2",
+            "time": "2026-12-09 14:47"
+        },
+        {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/09/35595959.jpg&M=1&s=Y&x=90&y=0&sw=1162&sh=775&exp=3600&w=300",
+            "title": "自殺攀青少年第二大死因 如何在危機前接住他們？賴清德：新設兒少署減壓",
+            "link": "https://udn.com//news/story/6839/9929674?from=udn-catebreaknews_ch2",
+            "time": "2026-12-09 14:39"
+        },
+        {
             "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/09/35595609.jpg&M=1&s=Y&x=35&y=53&sw=717&sh=447&exp=3600&w=300",
             "title": "選後對立氛圍未散！平路、志祺七七點破世代衝突根源：「這2件事」讓兩代漸行漸遠",
             "link": "https://udn.com//news/story/6839/9929461?from=udn-catebreaknews_ch2",
@@ -17,18 +29,6 @@
             "title": "車輛小專員21年後當董座！不只測汽機車 王正健跨出舒適圈搶科技、自駕財",
             "link": "https://udn.com//news/story/6839/9929379?from=udn-catebreaknews_ch2",
             "time": "2026-12-09 14:02"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/09/35595739.jpg&M=1&s=Y&x=0&y=0&sw=1211&sh=807&exp=3600&w=300",
-            "title": "谷歌TPU明年出貨直逼輝達 亞馬遜急了！賣自研晶片「養第4隻金雞母」還要跨幾關卡？",
-            "link": "https://udn.com//news/story/6839/9929370?from=udn-catebreaknews_ch2",
-            "time": "2026-12-09 13:58"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/09/35595256.jpg&M=1&s=Y&x=0&y=0&sw=1278&sh=852&exp=3600&w=300",
-            "title": "十二檔百億級ETF領息全攻略",
-            "link": "https://udn.com//news/story/6851/9929230?from=udn-catebreaknews_ch2",
-            "time": "2026-12-09 13:22"
         }
     ]
 }
