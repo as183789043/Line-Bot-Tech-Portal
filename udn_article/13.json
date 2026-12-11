@@ -1,6 +1,24 @@
 {
     "雜誌": [
         {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35602675.png&M=1&s=Y&x=0&y=0&sw=792&sh=528&exp=3600&w=300",
+            "title": "為何別人的AI能力強？Anthropic工程師揭5心法",
+            "link": "https://udn.com//news/story/6842/9934027?from=udn-catebreaknews_ch2",
+            "time": "2026-12-11 12:17"
+        },
+        {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35602509.jpg&M=1&s=Y&x=52&y=0&sw=678&sh=452&exp=3600&w=300",
+            "title": "日本店數超越Uniqlo！Workman傳奇推手東京獨家專訪",
+            "link": "https://udn.com//news/story/6837/9933970?from=udn-catebreaknews_ch2",
+            "time": "2026-12-11 11:44"
+        },
+        {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35602431.jpg&M=1&s=Y&x=0&y=0&sw=678&sh=452&exp=3600&w=300",
+            "title": "AI時代的股神投資準則，巴菲特最後一筆大單為何是Google",
+            "link": "https://udn.com//news/story/6837/9933926?from=udn-catebreaknews_ch2",
+            "time": "2026-12-11 11:28"
+        },
+        {
             "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/10/35598731.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600&w=300",
             "title": "工研院院士／院士會議：助臺成全球AI載具輸出國",
             "link": "https://udn.com//news/story/6905/9931514?from=udn-catebreaknews_ch2",
@@ -11,24 +29,6 @@
             "title": "工研院院士陳威明／將心比心　唯變不變",
             "link": "https://udn.com//news/story/6905/9931484?from=udn-catebreaknews_ch2",
             "time": "2026-12-10 15:09"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/10/35598681.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=300",
-            "title": "工研院院士邱順建／掌握技術　務實開創",
-            "link": "https://udn.com//news/story/6905/9931477?from=udn-catebreaknews_ch2",
-            "time": "2026-12-10 15:09"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/10/35598456.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=300",
-            "title": "工研院院士秦永沛／追根究柢　做到極致",
-            "link": "https://udn.com//news/story/6905/9931379?from=udn-catebreaknews_ch2",
-            "time": "2026-12-10 15:09"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/10/35599836.jpg&M=1&s=Y&x=0&y=0&sw=642&sh=428&exp=3600&w=300",
-            "title": "科學家發現象群萎縮的社會臨界點 恐是未來人類縮影",
-            "link": "https://udn.com//news/story/6897/9932140?from=udn-catebreaknews_ch2",
-            "time": "2026-12-10 15:08"
         }
     ]
 }
