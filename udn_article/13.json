@@ -1,6 +1,18 @@
 {
     "雜誌": [
         {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/15/35614944.jpg&M=1&s=Y&x=0&y=0&sw=944&sh=629&exp=3600&w=300",
+            "title": "黎智英已無法站立傳監獄演練死亡程序 4.9億資產恐充公",
+            "link": "https://udn.com//news/story/6839/9941516?from=udn-catebreaknews_ch2",
+            "time": "2026-12-15 16:37"
+        },
+        {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/15/35614661.jpg&M=1&s=Y&x=0&y=0&sw=1258&sh=838&exp=3600&w=300",
+            "title": "回應公投 政院修法拿掉「非核家園」經部：未聞台積電說缺水電土地",
+            "link": "https://udn.com//news/story/6839/9941482?from=udn-catebreaknews_ch2",
+            "time": "2026-12-15 15:24"
+        },
+        {
             "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/15/35614013.jpg&M=1&s=Y&x=0&y=106&sw=1122&sh=748&exp=3600&w=300",
             "title": "避開資工系 全球年輕世代正轉向3種「防AI淘汰」的職涯跑道",
             "link": "https://udn.com//news/story/6841/9941105?from=udn-catebreaknews_ch2",
@@ -17,18 +29,6 @@
             "title": "晶鏈高峰論壇／跨國協作建構矽光子生態系",
             "link": "https://udn.com//news/story/6905/9939633?from=udn-catebreaknews_ch2",
             "time": "2026-12-15 12:59"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/14/35611878.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=300",
-            "title": "晶鏈高峰論壇／打造智慧大腦 AI機器人時代的晶片新趨勢",
-            "link": "https://udn.com//news/story/6905/9939632?from=udn-catebreaknews_ch2",
-            "time": "2026-12-15 12:59"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/14/35611866.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=300",
-            "title": "晶鏈高峰論壇／深化全球可信任的 半導體合作網絡",
-            "link": "https://udn.com//news/story/6905/9939628?from=udn-catebreaknews_ch2",
-            "time": "2026-12-15 12:58"
         }
     ]
 }
