@@ -1,6 +1,18 @@
 {
     "雜誌": [
         {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/21/35630946.jpg&M=1&s=Y&x=0&y=0&sw=990&sh=660&exp=3600&w=300",
+            "title": "利物浦愛樂指揮換代",
+            "link": "https://udn.com//news/story/11184/9952696?from=udn-catebreaknews_ch2",
+            "time": "2026-12-21 11:18"
+        },
+        {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/21/35630957.jpg&M=1&s=Y&x=120&y=0&sw=930&sh=620&exp=3600&w=300",
+            "title": "國際大師鋼琴藝術節閃耀10年 1/23至2/2世界名師＆青年學子集結高雄",
+            "link": "https://udn.com//news/story/11184/9952704?from=udn-catebreaknews_ch2",
+            "time": "2026-12-21 11:18"
+        },
+        {
             "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/17/35621843.jpg&M=1&s=Y&x=0&y=0&sw=798&sh=532&exp=3600&w=300",
             "title": "睡眠不足如何挽救記憶力 研究：短時運動媲美午睡",
             "link": "https://udn.com//news/story/6897/9946382?from=udn-catebreaknews_ch2",
@@ -17,18 +29,6 @@
             "title": "智能載具衍生基礎建設商機",
             "link": "https://udn.com//news/story/11726/9943782?from=udn-catebreaknews_ch2",
             "time": "2026-12-20 09:21"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/20/35628620.png&M=1&s=Y&x=0&y=0&sw=1264&sh=843&exp=3600&w=300",
-            "title": "集合住宅充電樁落地的關鍵技術拼圖",
-            "link": "https://udn.com//news/story/6903/9943062?from=udn-catebreaknews_ch2",
-            "time": "2026-12-20 09:19"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/15/35615284.jpg&M=1&s=Y&x=0&y=0&sw=501&sh=334&exp=3600&w=300",
-            "title": "看懂氫能商業化落地與現地發電新局",
-            "link": "https://udn.com//news/story/6903/9941867?from=udn-catebreaknews_ch2",
-            "time": "2026-12-20 09:19"
         }
     ]
 }
