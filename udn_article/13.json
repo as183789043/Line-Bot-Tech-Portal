@@ -1,6 +1,18 @@
 {
     "雜誌": [
         {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/21/35631991.jpg&M=1&s=Y&x=40&y=116&sw=1240&sh=826&exp=3600&w=300",
+            "title": "木村拓哉難忘台灣粉絲！出道逾30年拒當傳奇 親揭巨星人生哲學",
+            "link": "https://udn.com//news/story/6969/9953324?from=udn-catebreaknews_ch2",
+            "time": "2026-12-21 15:26"
+        },
+        {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/21/35631906.jpg&M=1&s=Y&x=0&y=0&sw=798&sh=532&exp=3600&w=300",
+            "title": "11塊樂高有多少種組合？數學家耗時 20 年解開謎題",
+            "link": "https://udn.com//news/story/6897/9953288?from=udn-catebreaknews_ch2",
+            "time": "2026-12-21 15:07"
+        },
+        {
             "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/21/35630946.jpg&M=1&s=Y&x=0&y=0&sw=990&sh=660&exp=3600&w=300",
             "title": "利物浦愛樂指揮換代",
             "link": "https://udn.com//news/story/11184/9952696?from=udn-catebreaknews_ch2",
@@ -17,18 +29,6 @@
             "title": "睡眠不足如何挽救記憶力 研究：短時運動媲美午睡",
             "link": "https://udn.com//news/story/6897/9946382?from=udn-catebreaknews_ch2",
             "time": "2026-12-20 12:15"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/20/35628628.png&M=1&s=Y&x=0&y=0&sw=1264&sh=843&exp=3600&w=300",
-            "title": "打造安全可靠Physical AI 跨越機器人全生命週期",
-            "link": "https://udn.com//news/story/11726/9943813?from=udn-catebreaknews_ch2",
-            "time": "2026-12-20 09:21"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/20/35628625.png&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=300",
-            "title": "智能載具衍生基礎建設商機",
-            "link": "https://udn.com//news/story/11726/9943782?from=udn-catebreaknews_ch2",
-            "time": "2026-12-20 09:21"
         }
     ]
 }
