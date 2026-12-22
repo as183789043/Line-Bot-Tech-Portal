@@ -1,6 +1,12 @@
 {
     "雜誌": [
         {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://p.udn.com.tw/upf/2017_news/noimg_cid1015_5.jpg&w=300",
+            "title": "ChatGPT新功能 為什麼有AI專家建議直接關掉？",
+            "link": "https://udn.com//news/story/6841/9955310?from=udn-catebreaknews_ch2",
+            "time": "2026-12-22 13:26"
+        },
+        {
             "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/21/35631991.jpg&M=1&s=Y&x=40&y=116&sw=1240&sh=826&exp=3600&w=300",
             "title": "木村拓哉難忘台灣粉絲！出道逾30年拒當傳奇 親揭巨星人生哲學",
             "link": "https://udn.com//news/story/6969/9953324?from=udn-catebreaknews_ch2",
@@ -23,12 +29,6 @@
             "title": "國際大師鋼琴藝術節閃耀10年 1/23至2/2世界名師＆青年學子集結高雄",
             "link": "https://udn.com//news/story/11184/9952704?from=udn-catebreaknews_ch2",
             "time": "2026-12-21 11:18"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/17/35621843.jpg&M=1&s=Y&x=0&y=0&sw=798&sh=532&exp=3600&w=300",
-            "title": "睡眠不足如何挽救記憶力 研究：短時運動媲美午睡",
-            "link": "https://udn.com//news/story/6897/9946382?from=udn-catebreaknews_ch2",
-            "time": "2026-12-20 12:15"
         }
     ]
 }
