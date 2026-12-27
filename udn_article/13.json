@@ -1,34 +1,34 @@
 {
     "雜誌": [
         {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/24/35643285.jpg&M=1&s=Y&x=0&y=0&sw=858&sh=572&exp=3600&w=300",
+            "title": "AI資安威脅升溫",
+            "link": "https://udn.com//news/story/6848/9960701?from=udn-catebreaknews_ch2",
+            "time": "2026-12-27 07:40"
+        },
+        {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/24/35643283.jpg&M=1&s=Y&x=0&y=0&sw=1023&sh=682&exp=3600&w=300",
+            "title": "三地高雄客運拚淨零！電巴將破6成、4場站導入特爾快充",
+            "link": "https://udn.com//news/story/6848/9960684?from=udn-catebreaknews_ch2",
+            "time": "2026-12-27 07:39"
+        },
+        {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/03/24/34791612.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&exp=3600&w=300",
+            "title": "台灣製造＝中國製造？",
+            "link": "https://udn.com//news/story/6848/9960673?from=udn-catebreaknews_ch2",
+            "time": "2026-12-27 07:38"
+        },
+        {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/24/35643208.jpg&M=1&s=Y&x=0&y=0&sw=1248&sh=832&exp=3600&w=300",
+            "title": "高息成長股 跌出好價值！ETF大換股：聚焦AI伺服器、記憶體及電子通路族群",
+            "link": "https://udn.com//news/story/6848/9960663?from=udn-catebreaknews_ch2",
+            "time": "2026-12-27 07:36"
+        },
+        {
             "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/24/35642995.jpg&M=1&s=Y&x=47&y=0&sw=678&sh=452&exp=3600&w=300",
             "title": "企業人資用AI挑人、考核恐踩雷 勞動部：別把AI當裁員捷徑",
             "link": "https://udn.com//news/story/6837/9960532?from=udn-catebreaknews_ch2",
             "time": "2026-12-25 07:30"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/24/35642989.jpg&M=1&s=Y&x=24&y=0&sw=678&sh=452&exp=3600&w=300",
-            "title": "銀行拚命要你用App！中信金為何砸310億併安泰銀搶分行",
-            "link": "https://udn.com//news/story/6837/9960531?from=udn-catebreaknews_ch2",
-            "time": "2026-12-25 07:20"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/24/35642717.jpg&M=1&s=Y&x=236&y=0&sw=941&sh=627&exp=3600&w=300",
-            "title": "立端資安換機潮推升2027年成長",
-            "link": "https://udn.com//news/story/6850/9960124?from=udn-catebreaknews_ch2",
-            "time": "2026-12-24 14:33"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/24/35642707.jpg&M=1&s=Y&x=221&y=0&sw=934&sh=622&exp=3600&w=300",
-            "title": "100G DSP放量 2027年光通訊挑戰三倍成長",
-            "link": "https://udn.com//news/story/6850/9960125?from=udn-catebreaknews_ch2",
-            "time": "2026-12-24 14:32"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/24/35642704.jpg&M=1&s=Y&x=233&y=0&sw=938&sh=625&exp=3600&w=300",
-            "title": "複製啟碁的PQC黑馬：中磊",
-            "link": "https://udn.com//news/story/6850/9960119?from=udn-catebreaknews_ch2",
-            "time": "2026-12-24 14:30"
         }
     ]
 }
