@@ -1,6 +1,18 @@
 {
     "雜誌": [
         {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/28/35652271.jpg&M=1&s=Y&x=119&y=0&sw=930&sh=620&exp=3600&w=300",
+            "title": "搭配迪士尼音樂廳 洛城市中心將添中型演出場地",
+            "link": "https://udn.com//news/story/11184/9966617?from=udn-catebreaknews_ch2",
+            "time": "2026-12-29 07:26"
+        },
+        {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/28/35652272.jpg&M=1&s=Y&x=137&y=0&sw=930&sh=620&exp=3600&w=300",
+            "title": "音樂廳要整修 柏林愛樂或將「外宿」廢棄機場",
+            "link": "https://udn.com//news/story/11184/9966619?from=udn-catebreaknews_ch2",
+            "time": "2026-12-29 07:26"
+        },
+        {
             "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/23/35637536.jpg&M=1&s=Y&x=0&y=0&sw=1200&sh=800&exp=3600&w=300",
             "title": "A Winter Wonderland of Purple Crow Butterflies: A Leisurely Journey Through Maolin Valley",
             "link": "https://udn.com//news/story/6967/9957166?from=udn-catebreaknews_ch2",
@@ -16,18 +28,6 @@
             "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/23/35637498.jpg&M=1&s=Y&x=0&y=0&sw=1200&sh=800&exp=3600&w=300",
             "title": "Painting the Land's Vitality",
             "link": "https://udn.com//news/story/6967/9957134?from=udn-catebreaknews_ch2",
-            "time": "2026-12-27 08:51"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/23/35637470.jpg&M=1&s=Y&x=0&y=0&sw=1200&sh=800&exp=3600&w=300",
-            "title": "The Secret Behind Namasia's Delicious Century Eggs",
-            "link": "https://udn.com//news/story/6967/9957118?from=udn-catebreaknews_ch2",
-            "time": "2026-12-27 08:51"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35635930.jpg&M=1&s=Y&x=0&y=0&sw=1200&sh=800&exp=3600&w=300",
-            "title": "Reviving Sorghum and Red-Bud Taro: Siraya Traditions Come Back to Life",
-            "link": "https://udn.com//news/story/6967/9955943?from=udn-catebreaknews_ch2",
             "time": "2026-12-27 08:51"
         }
     ]
