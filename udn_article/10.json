@@ -1,6 +1,12 @@
 {
     "評論": [
         {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/31/35660753.png&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=300",
+            "title": "經濟日報社論／企業應讓轉型成為一門投資",
+            "link": "https://udn.com//news/story/7338/9971945?from=udn-catebreaknews_ch2",
+            "time": "2026-12-31 03:22"
+        },
+        {
             "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/31/35660706.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=300",
             "title": "聯合報黑白集／打古巴救不了跛腳",
             "link": "https://udn.com//news/story/7338/9972051?from=udn-catebreaknews_ch2",
@@ -19,16 +25,10 @@
             "time": "2026-12-31 00:15"
         },
         {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://p.udn.com.tw/upf/2017_news/noimg_cid6643_8.jpg&w=300",
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://p.udn.com.tw/upf/2017_news/noimg_cid6643_2.jpg&w=300",
             "title": "【重磅快評】綠「刺客任務」 台中搖擺州成關鍵",
             "link": "https://udn.com//news/story/11091/9971996?from=udn-catebreaknews_ch2",
             "time": "2026-12-31 00:12"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://p.udn.com.tw/upf/2017_news/noimg_cid6643_3.jpg&w=300",
-            "title": "喊聯合政府容易 聯合執政卻困難",
-            "link": "https://udn.com//news/story/7339/9972005?from=udn-catebreaknews_ch2",
-            "time": "2026-12-31 00:09"
         }
     ]
 }
