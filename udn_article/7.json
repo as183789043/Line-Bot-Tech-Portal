@@ -1,6 +1,12 @@
 {
     "股市": [
         {
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35666283.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600&w=300",
+            "title": "美國再打伊朗 分析師：政治因素影響有限 股市關鍵仍在AI",
+            "link": "https://udn.com//news/story/7251/9976082?from=udn-catebreaknews_ch2",
+            "time": "2027-01-02 12:24"
+        },
+        {
             "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/24/35549287.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=300",
             "title": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K",
             "link": "https://udn.com//news/story/7251/9975454?from=udn-catebreaknews_ch2",
@@ -13,7 +19,7 @@
             "time": "2027-01-02 03:23"
         },
         {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://p.udn.com.tw/upf/2017_news/noimg_cid6645_2.jpg&w=300",
+            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://p.udn.com.tw/upf/2017_news/noimg_cid6645_6.jpg&w=300",
             "title": "PCB大廠重金擴產…設備商跟著吃香 迅得、志聖、牧德營運添動能",
             "link": "https://udn.com//news/story/7251/9975487?from=udn-catebreaknews_ch2",
             "time": "2027-01-02 03:12"
@@ -23,12 +29,6 @@
             "title": "SpaceX新模型Grok 5評測超越Gemini 鴻海、緯創、英業達等可望受惠",
             "link": "https://udn.com//news/story/7251/9975480?from=udn-catebreaknews_ch2",
             "time": "2027-01-02 03:09"
-        },
-        {
-            "img_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/08/24/35257791.jpg&M=1&s=Y&x=0&y=0&sw=1189&sh=793&exp=3600&w=300",
-            "title": "矽晶圓業2027迎好年 景氣向上帶動產能滿載、報價調漲",
-            "link": "https://udn.com//news/story/7251/9975334?from=udn-catebreaknews_ch2",
-            "time": "2027-01-02 00:32"
         }
     ]
 }
